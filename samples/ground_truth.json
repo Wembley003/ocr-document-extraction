@@ -1,0 +1,34 @@
+{
+  "factura_001.png": {
+    "folio": "F-000123",
+    "fecha": "2026-12-10",
+    "rfc": "DEMO990101AB1",
+    "subtotal": 1000.0,
+    "iva": 160.0,
+    "total": 1160.0
+  },
+  "factura_002.png": {
+    "folio": "A-20458",
+    "fecha": "2026-11-05",
+    "rfc": "COMR880515XY2",
+    "subtotal": 4850.5,
+    "iva": 776.08,
+    "total": 5626.58
+  },
+  "factura_003.png": {
+    "folio": "B-77120",
+    "fecha": "2026-09-22",
+    "rfc": "SERV750320CD3",
+    "subtotal": 12340.0,
+    "iva": 1974.4,
+    "total": 14314.4
+  },
+  "recibo_001.png": {
+    "folio": "R-00987",
+    "fecha": "2026-12-01",
+    "rfc": "PERS820707EF4",
+    "subtotal": 750.0,
+    "iva": 120.0,
+    "total": 870.0
+  }
+}
